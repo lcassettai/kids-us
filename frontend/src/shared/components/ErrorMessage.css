@@ -1,0 +1,11 @@
+.error-container {
+  max-width: 500px;
+  margin: 0 auto;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+.message{
+    background: #ffe3e3;
+    padding: 10px;
+    border-radius: 10px;
+}
